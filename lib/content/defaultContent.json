@@ -1,0 +1,489 @@
+{
+  "brand": {
+    "name": "Search Visibility Engine",
+    "tagline": "A modular operating system for SEO, GEO, publicity, and proof of impact."
+  },
+  "pages": [
+    {
+      "slug": "home",
+      "path": "/",
+      "title": "Search Visibility Engine",
+      "summary": "A plug-and-play growth operating system for modern search visibility.",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "props": {
+            "eyebrow": "Modern Visibility Ops",
+            "title": "Build publicity systems that improve discoverability, not just dashboards.",
+            "body": "Search Visibility Engine unifies technical SEO, GEO, search submission workflows, social distribution, Web 2.0 repurposing, semantic metadata, analytics, and monetization planning in one modular product shell.",
+            "primaryLabel": "Explore the platform",
+            "primaryHref": "/platform",
+            "secondaryLabel": "Edit every page in Puck",
+            "secondaryHref": "/admin",
+            "badge": "Embeddable and standalone"
+          }
+        },
+        {
+          "type": "StatGridBlock",
+          "props": {
+            "title": "What this scaffold is optimized for",
+            "body": "The goal is strong execution, reliable attribution, and maintainable architecture.",
+            "itemsJson": "[{\"label\":\"Visibility pillars\",\"value\":\"10\"},{\"label\":\"Editable product pages\",\"value\":\"100%\"},{\"label\":\"Core data catalogs\",\"value\":\"Reusable\"},{\"label\":\"Launch stance\",\"value\":\"Compliance-first\"}]"
+          }
+        },
+        {
+          "type": "FeatureGridBlock",
+          "props": {
+            "eyebrow": "Coverage",
+            "title": "One engine, multiple discovery surfaces",
+            "body": "The product is framed as a legitimate growth operating system, not a spam machine.",
+            "itemsJson": "[{\"title\":\"Technical SEO\",\"body\":\"Crawlability, metadata, schema, speed, canonicals, and indexation workflows.\"},{\"title\":\"GEO and AI visibility\",\"body\":\"Answer formatting, entity sheets, and source pages that help AI systems cite you.\"},{\"title\":\"Search submissions\",\"body\":\"Sitemaps, IndexNow, verification tasks, and submission logs.\"},{\"title\":\"Distribution\",\"body\":\"Social, microsites, update pages, and campaign repurposing playbooks.\"}]"
+          }
+        },
+        {
+          "type": "StrategyBoardBlock",
+          "props": {
+            "eyebrow": "Operating model",
+            "title": "Best-practice strategy coverage built in",
+            "body": "These playbooks can drive recommendations, workflows, and automated queues later.",
+            "strategyIdsCsv": "technical-seo,search-submissions,geo-readiness,content-clustering,social-distribution,authority-growth,analytics-proof,monetization"
+          }
+        },
+        {
+          "type": "CtaBlock",
+          "props": {
+            "title": "Start with visibility systems that can prove what changed.",
+            "body": "Use this scaffold as a product shell today, then wire real connectors and jobs into it without reworking the editable front end.",
+            "primaryLabel": "Open admin",
+            "primaryHref": "/admin",
+            "secondaryLabel": "Review roadmap",
+            "secondaryHref": "/roadmap"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "platform",
+      "path": "/platform",
+      "title": "Platform",
+      "summary": "How the engine is organized for standalone and embedded use.",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "props": {
+            "eyebrow": "Platform",
+            "title": "A generic shell with reusable visibility intelligence underneath.",
+            "body": "The app is structured so the presentation layer stays editable in Puck while the strategy, metrics, and workflow logic remain reusable in a headless core package.",
+            "primaryLabel": "See strategies",
+            "primaryHref": "/strategies",
+            "secondaryLabel": "See integrations",
+            "secondaryHref": "/integrations",
+            "badge": "Headless-friendly"
+          }
+        },
+        {
+          "type": "NarrativeBlock",
+          "props": {
+            "eyebrow": "Architecture",
+            "title": "Designed to operate on its own or inside another product.",
+            "body": "The front end can be mounted as a standalone app or embedded surface. Underneath it, the core package can evolve into orchestration services, recommendation engines, and attribution logic.",
+            "pointsJson": "[\"Puck manages layout and editable messaging.\",\"Core catalogs define strategies, channels, workflows, and KPI cards.\",\"Connectors can later move into isolated packages or services.\",\"Analytics evidence is represented as product blocks, not hardcoded pages.\"]"
+          }
+        },
+        {
+          "type": "WorkflowBlock",
+          "props": {
+            "eyebrow": "Execution loops",
+            "title": "Visibility is a repeatable loop, not a one-time task list.",
+            "body": "The scaffold ships with reusable workflow views you can attach to projects or campaigns.",
+            "workflowId": "baseline"
+          }
+        },
+        {
+          "type": "FeatureGridBlock",
+          "props": {
+            "eyebrow": "Product modules",
+            "title": "Suggested module boundaries",
+            "body": "These boundaries keep the engine maintainable as it grows.",
+            "itemsJson": "[{\"title\":\"Onboarding and domain intake\",\"body\":\"Projects, domains, sitemap import, verification tasks, project settings.\"},{\"title\":\"Audit engine\",\"body\":\"Metadata, schema, canonicals, orphan pages, freshness, page quality, and speed recommendations.\"},{\"title\":\"Submission engine\",\"body\":\"Sitemap sync, IndexNow, URL queues, and submission status history.\"},{\"title\":\"Analytics and attribution\",\"body\":\"Clicks, impressions, assisted conversions, before and after views, and action logs.\"}]"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "strategies",
+      "path": "/strategies",
+      "title": "Strategies",
+      "summary": "The cross-channel growth playbooks in the engine.",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "props": {
+            "eyebrow": "Strategies",
+            "title": "Search ranking work gets stronger when it becomes a governed operating system.",
+            "body": "This page bundles the core strategy pillars behind the product so teams can decide what to automate, what to review, and what to measure.",
+            "primaryLabel": "See analytics proof",
+            "primaryHref": "/analytics",
+            "secondaryLabel": "See monetization",
+            "secondaryHref": "/monetization",
+            "badge": "Cross-channel coverage"
+          }
+        },
+        {
+          "type": "StrategyBoardBlock",
+          "props": {
+            "eyebrow": "Playbooks",
+            "title": "Thorough coverage across SEO, GEO, distribution, and revenue",
+            "body": "This is where the product can stay broad without turning into one big, fragile monolith.",
+            "strategyIdsCsv": ""
+          }
+        },
+        {
+          "type": "ChannelMatrixBlock",
+          "props": {
+            "eyebrow": "Channels",
+            "title": "Search, social, AI discovery, and repurposing surfaces",
+            "body": "Channels are represented independently so they can be turned on as connectors, not hardcoded features.",
+            "channelIdsCsv": "google,bing,ai,linkedin,x,youtube,instagram,tiktok,pinterest,microsites"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "analytics",
+      "path": "/analytics",
+      "title": "Analytics",
+      "summary": "How the engine proves that publicity work is affecting outcomes.",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "props": {
+            "eyebrow": "Analytics",
+            "title": "Show why the visibility work matters with concrete KPIs and action logs.",
+            "body": "The scaffold includes editable reporting pages that can later attach to live Search Console, GA4, Bing, and internal attribution data.",
+            "primaryLabel": "View roadmap",
+            "primaryHref": "/roadmap",
+            "secondaryLabel": "View monetization",
+            "secondaryHref": "/monetization",
+            "badge": "Metrics-first"
+          }
+        },
+        {
+          "type": "AnalyticsSnapshotBlock",
+          "props": {
+            "eyebrow": "Example scorecard",
+            "title": "Momentum visibility program",
+            "body": "This example shows the kind of proof layer the app should provide after connectors are wired in.",
+            "profileId": "momentum"
+          }
+        },
+        {
+          "type": "NarrativeBlock",
+          "props": {
+            "eyebrow": "Attribution stance",
+            "title": "Separate direct measurement from modeled contribution.",
+            "body": "A trustworthy reporting layer should show what the engine changed, what happened afterward, and where the evidence is strong versus estimated.",
+            "pointsJson": "[\"Log each submission, publication, and recommendation approval.\",\"Compare before and after impressions, clicks, and indexed URL counts.\",\"Show assisted conversions alongside directly attributed leads.\",\"Label any modeled attribution clearly so users do not confuse it with certainties.\"]"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "monetization",
+      "path": "/monetization",
+      "title": "Monetization",
+      "summary": "How the product can both make money and help customers turn traffic into revenue.",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "props": {
+            "eyebrow": "Monetization",
+            "title": "Tie visibility gains to offers, leads, and revenue paths.",
+            "body": "A publicity engine gets much more valuable when it can connect visibility growth to lead capture, upgrade flows, or affiliate economics.",
+            "primaryLabel": "See integrations",
+            "primaryHref": "/integrations",
+            "secondaryLabel": "Edit plans",
+            "secondaryHref": "/admin/edit/monetization",
+            "badge": "Revenue-aware"
+          }
+        },
+        {
+          "type": "PricingBlock",
+          "props": {
+            "eyebrow": "Product packaging",
+            "title": "Suggested SaaS packaging",
+            "body": "These plans are placeholders you can edit entirely from Puck.",
+            "plansJson": "[{\"name\":\"Starter\",\"price\":\"$49/mo\",\"summary\":\"Single project, core audits, editable landing pages.\",\"features\":[\"1 workspace\",\"basic scorecards\",\"manual approvals\"]},{\"name\":\"Growth\",\"price\":\"$199/mo\",\"summary\":\"Multi-project operations with distribution and scheduled reporting.\",\"features\":[\"5 projects\",\"scheduled reports\",\"campaign playbooks\"]},{\"name\":\"Agency\",\"price\":\"Custom\",\"summary\":\"White-label reporting, client workspaces, and managed-service operations.\",\"features\":[\"client viewers\",\"white label\",\"operator roles\"]}]"
+          }
+        },
+        {
+          "type": "FeatureGridBlock",
+          "props": {
+            "eyebrow": "Customer monetization",
+            "title": "Ways the app can help customers monetize visibility gains",
+            "body": "This is separate from your own SaaS pricing.",
+            "itemsJson": "[{\"title\":\"Lead-gen offers\",\"body\":\"Track forms, demos, calls, and sales-qualified actions from organic and AI-assisted traffic.\"},{\"title\":\"Affiliate and partner revenue\",\"body\":\"Track campaign links and landing pages tied to promoted products or partners.\"},{\"title\":\"Sponsored content and launches\",\"body\":\"Show which publicity pushes supported launch periods and downstream revenue.\"},{\"title\":\"CTA experiments\",\"body\":\"Test offer framing and routing on landing pages built inside the platform.\"}]"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "integrations",
+      "path": "/integrations",
+      "title": "Integrations",
+      "summary": "The connector shape for search engines, analytics, and social channels.",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "props": {
+            "eyebrow": "Integrations",
+            "title": "Treat external platforms as connectors so the product stays maintainable.",
+            "body": "Search engines, analytics providers, and social destinations should be isolated behind connector contracts instead of spreading logic across the UI.",
+            "primaryLabel": "See platform",
+            "primaryHref": "/platform",
+            "secondaryLabel": "See roadmap",
+            "secondaryHref": "/roadmap",
+            "badge": "Connector-driven"
+          }
+        },
+        {
+          "type": "IntegrationGridBlock",
+          "props": {
+            "eyebrow": "Priority connectors",
+            "title": "Recommended first integrations",
+            "body": "These are the highest-leverage integrations for a Phase 1 build.",
+            "itemsJson": "[{\"title\":\"Google Search Console\",\"body\":\"Verification tasks, coverage status, sitemap submission, query and page performance metrics.\"},{\"title\":\"Bing Webmaster Tools\",\"body\":\"Indexation, keyword visibility, and Bing ecosystem coverage.\"},{\"title\":\"GA4\",\"body\":\"Sessions, conversions, landing-page behavior, and assisted paths.\"},{\"title\":\"IndexNow\",\"body\":\"Fast URL notifications where supported.\"},{\"title\":\"Social APIs\",\"body\":\"Draft queues, publication logs, and post-level reach snapshots.\"},{\"title\":\"Webhook layer\",\"body\":\"Embed the engine inside another app or workflow system with clean trigger points.\"}]"
+          }
+        },
+        {
+          "type": "WorkflowBlock",
+          "props": {
+            "eyebrow": "Campaign flow",
+            "title": "A connector-friendly campaign loop",
+            "body": "This view illustrates how integration points fit into publishing and measurement.",
+            "workflowId": "campaign"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "submissions",
+      "path": "/submissions",
+      "title": "Submissions",
+      "summary": "Search engine submission workflows and connector-aware status operations.",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "props": {
+            "eyebrow": "Stage 3",
+            "title": "Operationalize sitemap and URL submissions with governed connector workflows.",
+            "body": "Search Visibility Engine now includes a dedicated submissions workspace for Google, Bing, and IndexNow flows, with history and next-step logging built in.",
+            "primaryLabel": "Open submissions workspace",
+            "primaryHref": "/submissions",
+            "secondaryLabel": "Review integrations",
+            "secondaryHref": "/integrations",
+            "badge": "Submission control"
+          }
+        },
+        {
+          "type": "FeatureGridBlock",
+          "props": {
+            "eyebrow": "What Stage 3 adds",
+            "title": "Search submission capabilities",
+            "body": "The goal of this stage is repeatable, trackable submission operations rather than one-off ad hoc steps.",
+            "itemsJson": "[{\"title\":\"Connector-aware runs\",\"body\":\"Choose Google, Bing, or IndexNow and prepare the right submission workflow for each one.\"},{\"title\":\"Sitemap and URL actions\",\"body\":\"Handle sitemap pushes separately from high-priority URL notifications.\"},{\"title\":\"Submission history\",\"body\":\"Log what was sent, how many targets were affected, and which steps still need manual completion.\"},{\"title\":\"IndexNow live-ready path\",\"body\":\"Produce a dry-run payload now and enable direct notifications when key details are available.\"}]"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "recommendations",
+      "path": "/recommendations",
+      "title": "Recommendations",
+      "summary": "Structured SEO and GEO action plans generated from audit data.",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "props": {
+            "eyebrow": "Stage 4",
+            "title": "Turn findings into prioritized SEO and GEO action plans.",
+            "body": "The recommendation engine converts audit output into concrete next steps across metadata, schema, trust, content, internal linking, and submission operations.",
+            "primaryLabel": "Open recommendations workspace",
+            "primaryHref": "/recommendations",
+            "secondaryLabel": "Run an audit first",
+            "secondaryHref": "/workspace",
+            "badge": "Recommendation engine"
+          }
+        },
+        {
+          "type": "FeatureGridBlock",
+          "props": {
+            "eyebrow": "What Stage 4 adds",
+            "title": "Recommendation system outputs",
+            "body": "This stage moves the product from diagnostics into guided optimization planning.",
+            "itemsJson": "[{\"title\":\"Priority scoring\",\"body\":\"Each recommendation gets a practical priority score based on severity, impact, effort, and confidence.\"},{\"title\":\"SEO and GEO pillars\",\"body\":\"Recommendations are grouped across metadata, schema, trust, content, internal linking, and submission operations.\"},{\"title\":\"Roadmap sequencing\",\"body\":\"The engine buckets work into now, next, and later horizons so teams can execute in order.\"},{\"title\":\"AI visibility angle\",\"body\":\"Each recommendation includes a GEO-oriented rationale, not just a classic SEO explanation.\"}]"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "distribution",
+      "path": "/distribution",
+      "title": "Distribution",
+      "summary": "Channel planning, repurposing queues, and campaign execution playbooks.",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "props": {
+            "eyebrow": "Stage 5",
+            "title": "Distribute improvements through campaigns, channel plans, and repurposing queues.",
+            "body": "The distribution engine turns audit-backed recommendations into channel-specific campaign plans, queued assets, and execution logs for social, owned, and landing-page distribution.",
+            "primaryLabel": "Open distribution workspace",
+            "primaryHref": "/distribution",
+            "secondaryLabel": "Review recommendations",
+            "secondaryHref": "/recommendations",
+            "badge": "Distribution engine"
+          }
+        },
+        {
+          "type": "FeatureGridBlock",
+          "props": {
+            "eyebrow": "What Stage 5 adds",
+            "title": "Distribution system outputs",
+            "body": "This stage moves the product from planning improvements into planning their amplification.",
+            "itemsJson": "[{\"title\":\"Channel plans\",\"body\":\"Create LinkedIn, X, YouTube, microsite, and email plans tied to the highest-priority recommendations.\"},{\"title\":\"Repurposing queue\",\"body\":\"Generate reusable campaign assets and short-form variations from top recommendation themes.\"},{\"title\":\"Execution log\",\"body\":\"Track operational handoffs and next actions for distribution work.\"},{\"title\":\"Saved campaign history\",\"body\":\"Persist campaign plans so later reporting and headless consumers can reference the same artifact history.\"}]"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "reporting",
+      "path": "/reporting",
+      "title": "Reporting",
+      "summary": "Exact app-activity reporting, proof notes, and attribution timelines.",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "props": {
+            "eyebrow": "Stage 6",
+            "title": "Combine audits, submissions, recommendations, and distribution into one reporting layer.",
+            "body": "The reporting workspace creates exact persisted activity counts, channel evidence views, and an attribution timeline. It does not claim external search or revenue metrics until live integrations are connected.",
+            "primaryLabel": "Open reporting workspace",
+            "primaryHref": "/reporting",
+            "secondaryLabel": "Review distribution",
+            "secondaryHref": "/distribution",
+            "badge": "Reporting and attribution"
+          }
+        },
+        {
+          "type": "FeatureGridBlock",
+          "props": {
+            "eyebrow": "What Stage 6 adds",
+            "title": "Reporting system outputs",
+            "body": "This stage explains progress and contribution with proof-backed app activity, even before live GSC and GA4 data are connected.",
+            "itemsJson": "[{\"title\":\"Exact persisted metrics\",\"body\":\"Count saved audits, submissions, recommendation plans, and distribution plans directly from persistence.\"},{\"title\":\"Attribution timeline\",\"body\":\"Show what changed and when across audit, submission, recommendation, and distribution stages.\"},{\"title\":\"Channel evidence view\",\"body\":\"Report exact counts of recorded execution activity by channel instead of guessed contribution percentages.\"},{\"title\":\"Method notes\",\"body\":\"Keep a clear boundary between exact internal activity and future measured external analytics.\"}]"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "monetization-workspace",
+      "path": "/monetization-workspace",
+      "title": "Monetization Workspace",
+      "summary": "Offer planning, CTA experiments, and clearly labeled monetization scenarios.",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "props": {
+            "eyebrow": "Stage 7",
+            "title": "Connect visibility improvements to offers, experiments, and honest monetization planning.",
+            "body": "The monetization workspace turns search and distribution momentum into concrete offer planning, CTA experiments, and non-measured revenue scenarios with explicit assumptions.",
+            "primaryLabel": "Open monetization workspace",
+            "primaryHref": "/monetization-workspace",
+            "secondaryLabel": "Review reporting",
+            "secondaryHref": "/reporting",
+            "badge": "Monetization layer"
+          }
+        },
+        {
+          "type": "FeatureGridBlock",
+          "props": {
+            "eyebrow": "What Stage 7 adds",
+            "title": "Monetization system outputs",
+            "body": "This stage makes the platform more commercially useful by connecting traffic growth to offer and funnel planning.",
+            "itemsJson": "[{\"title\":\"Offer mapping\",\"body\":\"Create primary and secondary offers based on the inferred business model and recommendation themes.\"},{\"title\":\"CTA experiments\",\"body\":\"Plan experiments around CTA framing, trust placement, and funnel movement.\"},{\"title\":\"Scenario planning\",\"body\":\"Describe possible monetization paths without presenting revenue estimates as measured facts.\"},{\"title\":\"Funnel status\",\"body\":\"Show which funnel stages are measured versus still awaiting real analytics and CRM data.\"}]"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "embed",
+      "path": "/embed",
+      "title": "Embed",
+      "summary": "Embedded and headless usage surfaces for the engine.",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "props": {
+            "eyebrow": "Stage 8",
+            "title": "Use the engine through APIs, SDK helpers, and embedded widgets.",
+            "body": "Stage 8 exposes a headless snapshot API and a compact embedded dashboard so the product can be integrated into another application, not just used as a standalone UI.",
+            "primaryLabel": "Open embed overview",
+            "primaryHref": "/embed/overview",
+            "secondaryLabel": "Open reporting",
+            "secondaryHref": "/reporting",
+            "badge": "Embedded and headless"
+          }
+        },
+        {
+          "type": "FeatureGridBlock",
+          "props": {
+            "eyebrow": "What Stage 8 adds",
+            "title": "Headless and embedded outputs",
+            "body": "This stage shifts the engine from app-only usage into integration-friendly surfaces.",
+            "itemsJson": "[{\"title\":\"Headless snapshot API\",\"body\":\"Expose a compact JSON summary across stages for external products or dashboards.\"},{\"title\":\"SDK helpers\",\"body\":\"Call stage APIs from another app with lightweight helper functions from the core package.\"},{\"title\":\"Embedded dashboard route\",\"body\":\"Render a reduced-chrome visibility snapshot at /embed/overview for in-product embedding.\"},{\"title\":\"Package exports\",\"body\":\"Expose core/headless helpers through package exports for integration use.\"}]"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "roadmap",
+      "path": "/roadmap",
+      "title": "Roadmap",
+      "summary": "A practical build order for turning the scaffold into a working platform.",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "props": {
+            "eyebrow": "Roadmap",
+            "title": "Start with trustworthy capabilities, then scale the automation layer.",
+            "body": "The fastest honest path is to build reporting, audits, connectors, and approvals before trying to automate everything at once.",
+            "primaryLabel": "Open admin",
+            "primaryHref": "/admin",
+            "secondaryLabel": "Back home",
+            "secondaryHref": "/",
+            "badge": "Stage-based rollout"
+          }
+        },
+        {
+          "type": "FeatureGridBlock",
+          "props": {
+            "eyebrow": "Build order",
+            "title": "Recommended implementation sequence",
+            "body": "This scaffold is already stage one. The next steps can layer in real execution.",
+            "itemsJson": "[{\"title\":\"1. Persistence and auth\",\"body\":\"Add Postgres-backed projects, users, roles, and domains.\"},{\"title\":\"2. Audit MVP\",\"body\":\"Ship crawl, metadata, schema, and indexability diagnostics with recommendation queues.\"},{\"title\":\"3. Submission workflows\",\"body\":\"Add GSC, Bing, sitemap sync, and IndexNow operations with logs.\"},{\"title\":\"4. Distribution and monetization\",\"body\":\"Add approval flows, post queues, and CTA/revenue tracking.\"}]"
+          }
+        },
+        {
+          "type": "AnalyticsSnapshotBlock",
+          "props": {
+            "eyebrow": "Expansion example",
+            "title": "Local expansion scorecard",
+            "body": "A second example profile shows how the product can support multi-location or multi-market use cases.",
+            "profileId": "local-expansion"
+          }
+        }
+      ]
+    }
+  ]
+}

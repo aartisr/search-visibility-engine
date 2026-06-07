@@ -1,0 +1,25 @@
+{
+  "name": "search-visibility-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone search visibility and publicity operating system built with Next.js, TanStack, shared persistence, and Puck-editable pages.",
+  "exports": {
+    "./headless": "./packages/core/src/headlessClient.js",
+    "./core": "./packages/core/src/index.js"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "check": "npm run build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@puckeditor/core": "^0.21.2",
+    "@supabase/supabase-js": "^2.106.2",
+    "@tanstack/react-query": "^5.100.14",
+    "@tanstack/react-table": "^8.21.3",
+    "next": "^16.2.6",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

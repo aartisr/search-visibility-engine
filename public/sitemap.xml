@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://search-visibility-engine.example/</loc>
+  </url>
+  <url>
+    <loc>https://search-visibility-engine.example/platform</loc>
+  </url>
+  <url>
+    <loc>https://search-visibility-engine.example/strategies</loc>
+  </url>
+  <url>
+    <loc>https://search-visibility-engine.example/analytics</loc>
+  </url>
+</urlset>
